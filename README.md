@@ -51,14 +51,22 @@ Then open `index.html` in your browser. For a local server, you can run `npx ser
 ## Project structure
 
 ```
-├── index.html     # Page structure, demo section and modals
-├── style.css      # Styling and responsive rules
-├── script.js      # Demo app logic, auth, modals and animations
-├── campus.png     # Hero background
-├── dashboard.png  # Hero dashboard image
-├── icon1–6.jpg    # Feature icons
-├── graduates.jpg  # Benefits section image
-└── sarah.jpg, chen.jpg, lisa.jpg  # Testimonial avatars
+Alumni-Management-System/
+│
+├── assets/
+│   ├── images/
+│   │   ├── campus.png
+│   │   ├── dashboard.png
+│   │   ├── graduates.jpg
+│   │   └── ...
+│   │
+│   └── icons/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── .gitignore
 ```
 
 ## Customising the demo data
