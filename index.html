@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conexus – Alumni Management Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="navbar-container">
+    <a href="#top" class="logo">Conexus</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#features">Features</a>
+      <a href="#demo">Live demo</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#" class="contact-link">Contact</a>
+    </nav>
+    <div class="auth-buttons" id="auth">
+      <a href="#" class="sign-in">Sign In</a>
+      <a href="#" class="btn-primary">Get Started</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>Connect your <span class="highlight">alumni network</span></h1>
+      <p>Directory, mentorship, events and fundraising in one place. Try the working prototype below, no sign-up needed.</p>
+      <div class="hero-buttons">
+        <a href="#demo" class="btn-primary go-demo">Try the live demo</a>
+        <a href="#" class="btn-outline contact-link">Request Demo</a>
+      </div>
+      <p class="note">✓ No credit card required · 14-day free trial</p>
+    </div>
+    <div class="hero-img"><img src="dashboard.png" alt="Conexus dashboard screenshot"></div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="stat-box"><h2 data-count="10000" data-suffix="+">10K+</h2><p>Alumni connected</p></div>
+  <div class="stat-box"><h2 data-count="500" data-suffix="+">500+</h2><p>Institutions</p></div>
+  <div class="stat-box"><h2 data-count="2" data-suffix="M+">2M+</h2><p>Interactions</p></div>
+  <div class="stat-box"><h2 data-count="98" data-suffix="%">98%</h2><p>Satisfaction</p></div>
+</section>
+
+<section id="features" class="features">
+  <div class="feature-box"><div class="feature-header"><div class="icon"><img src="icon1.jpg" alt=""></div><h3>Centralized Database</h3></div><p>Store and manage all alumni information in one secure platform with search and filtering.</p></div>
+  <div class="feature-box"><div class="feature-header"><div class="icon"><img src="icon2.jpg" alt=""></div><h3>Mentorship Programs</h3></div><p>Connect experienced alumni with students through structured matching and tracking.</p></div>
+  <div class="feature-box"><div class="feature-header"><div class="icon"><img src="icon3.jpg" alt=""></div><h3>Event Management</h3></div><p>Organize reunions and networking events with RSVP and communication tools.</p></div>
+  <div class="feature-box"><div class="feature-header"><div class="icon"><img src="icon4.jpg" alt=""></div><h3>Fundraising Tools</h3></div><p>Launch donation campaigns, track contributions and engage alumni in giving.</p></div>
+  <div class="feature-box"><div class="feature-header"><div class="icon"><img src="icon5.jpg" alt=""></div><h3>Communication Hub</h3></div><p>Send newsletters and announcements to targeted alumni groups.</p></div>
+  <div class="feature-box"><div class="feature-header"><div class="icon"><img src="icon6.jpg" alt=""></div><h3>Analytics &amp; Insights</h3></div><p>Track engagement, career progression and growth with reporting tools.</p></div>
+</section>
+
+<section id="demo" class="demo">
+  <h2>Try the platform</h2>
+  <p class="subheading">A working prototype with sample data. Your actions are saved in this browser.</p>
+  <div class="app">
+    <div class="app-tabs" role="tablist">
+      <button class="tab active" data-tab="directory" role="tab">Directory</button>
+      <button class="tab" data-tab="mentors" role="tab">Mentorship</button>
+      <button class="tab" data-tab="events" role="tab">Events</button>
+      <button class="tab" data-tab="giving" role="tab">Giving</button>
+    </div>
+    <div class="summary" id="summary"></div>
+    <div id="panel"></div>
+    <button class="reset" id="reset">Reset demo data</button>
+  </div>
+</section>
+
+<section id="benefits" class="benefits">
+  <div class="benefits-text">
+    <h2>Transform your alumni relations</h2>
+    <ul>
+      <li><strong>Strengthen institutional bonds</strong> – Build lasting relationships beyond graduation.</li>
+      <li><strong>Expand career opportunities</strong> – Connect students with professionals.</li>
+      <li><strong>Increase fundraising success</strong> – Leverage alumni networks for growth.</li>
+      <li><strong>Enhance institutional reputation</strong> – Showcase alumni achievements.</li>
+    </ul>
+  </div>
+  <div class="benefits-img"><img src="graduates.jpg" alt="Graduates throwing caps"></div>
+</section>
+
+<section id="testimonials" class="testimonials">
+  <h2>What our institutions say</h2>
+  <p class="subheading">Trusted by leading educational institutions worldwide</p>
+  <div class="testimonial-grid">
+    <div class="testimonial"><img src="sarah.jpg" alt="Sarah Johnson"><p>"Conexus transformed how we engage with graduates. Fundraising increased by 300%, and mentorship programs are thriving."</p><strong>Dr. Sarah Johnson</strong><br><span>Alumni Relations Director, Stanford University</span></div>
+    <div class="testimonial"><img src="chen.jpg" alt="Michael Chen"><p>"The platform made it effortless to organize our 50th reunion. Seamless communication and over 80% attendance!"</p><strong>Prof. Michael Chen</strong><br><span>Dean of Students, MIT</span></div>
+    <div class="testimonial"><img src="lisa.jpg" alt="Lisa Rodriguez"><p>"Our students have direct access to industry mentors. Career placement rates improved significantly."</p><strong>Lisa Rodriguez</strong><br><span>Career Services Director, Harvard Business School</span></div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <h2>Stay updated</h2>
+  <p>Get the latest alumni engagement insights and platform updates</p>
+  <form class="newsletter-form" id="news-form">
+    <input type="email" placeholder="Enter your email" aria-label="Email" required>
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+
+<section class="cta">
+  <h2>Ready to transform your alumni network?</h2>
+  <p>Join hundreds of institutions already building stronger alumni communities</p>
+  <a href="#" class="btn-primary">Start Free Trial</a>
+  <a href="#" class="btn-outline contact-link">Schedule Demo</a>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-left">
+      <div class="logo">Conexus</div>
+      <p>Empowering educational institutions to build thriving alumni communities through innovative digital solutions.</p>
+      <div class="social-icons"><a href="#" class="icon-circle">in</a><a href="#" class="icon-circle">X</a><a href="#" class="icon-circle">f</a></div>
+    </div>
+    <div class="footer-center">
+      <div class="links-column"><h4>Product</h4><a href="#features">Features</a><a href="#demo">Demo</a><a href="#demo" data-goto="directory">Alumni Directory</a></div>
+      <div class="links-column"><h4>Support</h4><a href="#" class="contact-link">Contact Us</a><a href="#">Help Center</a><a href="#">Privacy Policy</a></div>
+    </div>
+    <div class="footer-right"></div>
+  </div>
+  <hr>
+  <div class="footer-bottom"><p>© 2026 Conexus. All rights reserved.</p></div>
+</footer>
+
+<div id="signin-modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-content">
+    <span class="close" data-close>&times;</span>
+    <h2>Sign In</h2>
+    <form id="signin-form">
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <p class="form-error" id="signin-error"></p>
+      <button type="submit" class="btn-primary">Sign In</button>
+    </form>
+    <p>No account? <a href="#" data-switch="signup-modal">Sign up</a></p>
+  </div>
+</div>
+
+<div id="signup-modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-content">
+    <span class="close" data-close>&times;</span>
+    <h2>Create Account</h2>
+    <form id="signup-form">
+      <input type="text" name="name" placeholder="Full name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="text" name="inst" placeholder="Institution" required>
+      <select name="role" required><option>Administrator</option><option>Student</option><option>Alumnus</option></select>
+      <input type="password" name="password" placeholder="Password (min 6 characters)" minlength="6" required>
+      <button type="submit" class="btn-primary">Create Account</button>
+    </form>
+    <p>Already have an account? <a href="#" data-switch="signin-modal">Sign in</a></p>
+  </div>
+</div>
+
+<div id="contact-modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-content">
+    <span class="close" data-close>&times;</span>
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Full name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Institution (optional)">
+      <textarea id="msg" placeholder="Message" rows="4" maxlength="500" required></textarea>
+      <p id="char-count">0/500 characters</p>
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
